@@ -1,0 +1,17 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background Circle -->
+  <circle cx="100" cy="100" r="95" fill="#10B981" opacity="0.1"/>
+  
+  <!-- Main Circle Background -->
+  <circle cx="100" cy="100" r="70" fill="#10B981"/>
+  
+  <!-- Letter F -->
+  <g transform="translate(75, 60)">
+    <path d="M 0 0 L 0 80 M 0 0 L 45 0 M 0 35 L 35 35" 
+          stroke="white" 
+          stroke-width="12" 
+          stroke-linecap="round" 
+          stroke-linejoin="round" 
+          fill="none"/>
+  </g>
+</svg>
